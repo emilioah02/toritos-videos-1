@@ -133,7 +133,14 @@
    "t": "Reacciones químicas",
    "dur": 330.3,
    "mb": 18.6
+  },
+  "propedeutico|Física|Electricidad y Magnetismo": {
+   "u": "https://emilioah02.github.io/toritos-videos-1/v/propedeutico__fisica__electricidad-y-magnetismo.mp4?v=5cb08ec78d2f",
+   "p": "https://emilioah02.github.io/toritos-videos-1/p/propedeutico__fisica__electricidad-y-magnetismo.jpg?v=5cb08ec78d2f",
+   "t": "Electricidad y magnetismo",
+   "dur": 304.2,
+   "mb": 15.5
   }
  },
- "actualizado": "2026-12-25T18:48:32"
+ "actualizado": "2026-12-25T20:46:36"
 }
