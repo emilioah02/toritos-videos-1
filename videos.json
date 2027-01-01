@@ -476,7 +476,14 @@
    "t": "Fluidos",
    "dur": 282.3,
    "mb": 16.5
+  },
+  "propedeutico|Física|Mediciones": {
+   "u": "https://emilioah02.github.io/toritos-videos-2/v/propedeutico__fisica__mediciones.mp4?v=f871ebf5dda2",
+   "p": "https://emilioah02.github.io/toritos-videos-2/p/propedeutico__fisica__mediciones.jpg?v=f871ebf5dda2",
+   "t": "Mediciones y Sistema Internacional",
+   "dur": 315.9,
+   "mb": 19.3
   }
  },
- "actualizado": "2027-01-01T01:19:11"
+ "actualizado": "2027-01-01T02:32:43"
 }
