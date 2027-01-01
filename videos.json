@@ -469,7 +469,14 @@
    "t": "Tabla periódica",
    "dur": 315.8,
    "mb": 15.8
+  },
+  "propedeutico|Física|Fluidos": {
+   "u": "https://emilioah02.github.io/toritos-videos-2/v/propedeutico__fisica__fluidos.mp4?v=a5943d139c9c",
+   "p": "https://emilioah02.github.io/toritos-videos-2/p/propedeutico__fisica__fluidos.jpg?v=a5943d139c9c",
+   "t": "Fluidos",
+   "dur": 282.3,
+   "mb": 16.5
   }
  },
- "actualizado": "2027-01-01T00:16:39"
+ "actualizado": "2027-01-01T01:19:11"
 }
